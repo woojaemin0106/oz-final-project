@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>caclculator</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="calculator-container">
+      <div class="calculator-display">0</div>
+      <div class="buttons">
+        <div class="buttons-l">
+          <img src="tamer.png" class="red" />
+          <img src="3.png" class="yellow" />
+          <img src="dats.png" class="green" />
+        </div>
+        <div class="buttons-r">
+          <img src="1.png" class="back_space" />
+        </div>
+      </div>
+
+      <div class="calculator-buttons">
+        <button class="function button" id="function_clear" value="clear">
+          C
+        </button>
+        <button class="function button" id="function_action" value="ce">
+          ±
+        </button>
+        <button class="function button" id="function_del_button" value="del">
+          %
+        </button>
+        <button class="operator button" id="operator_button" value="÷">
+          ÷
+        </button>
+
+        <button class="number button" value="7">7</button>
+        <button class="number button" value="8">8</button>
+        <button class="number button" value="9">9</button>
+        <button class="operator button" value="*">x</button>
+
+        <button class="number button" value="4">4</button>
+        <button class="number button" value="5">5</button>
+        <button class="number button" value="6">6</button>
+        <button class="operator button" value="-">-</button>
+
+        <button class="number button" value="1">1</button>
+        <button class="number button" value="2">2</button>
+        <button class="number button" value="3">3</button>
+        <button class="operator button" value="+">+</button>
+
+        <button class="Add">+/-</button>
+        <button class="number button" id="number_zero" value="0">0</button>
+        <button class="button point button" id="point_button" value=".">
+          .
+        </button>
+        <button class="button result_button" id="result_button" value="=">
+          =
+        </button>
+        <script src="script.js"></script>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  padding-top: 100px;
+  font-family: "SamsungOne", "Noto Sans KR", sans-serif;
+}
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  width: 670px;
+  height: 75rem;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  background-color: #010101;
+  border-radius: 5rem;
+}
+.buttons {
+  display: flex;
+  align-items: center;
+  width: 85%;
+  margin: 0 auto 10px auto;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  justify-content: space-between;
+}
+.buttons-l {
+  margin-left: 2.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+.buttons-r {
+  margin-right: 3.8rem;
+  margin-bottom: 2rem;
+}
+.buttons img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  filter: brightness(4) sepia(0.4) saturate(1.8) hue-rotate(320deg);
+}
+
+.red {
+  color: #ffefe0;
+}
+.yellow {
+  color: #eaccaf;
+}
+.green {
+  color: #eaccaf;
+}
+
+.calculator-display {
+  margin: 0 auto;
+  width: 85%;
+  height: 140px;
+  color: red;
+  margin-bottom: 35px;
+}
+.calculator-buttons {
+  margin: 0 auto;
+  width: 85%;
+  height: 600px;
+  color: blue;
+  gap: 15px;
+  width: 85%;
+  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+/* #number_zero {
+  grid-column: span 2;
+  width: 100%;
+  border-radius: 60px;
+} */
+.calculator-buttons button {
+  font-size: 50px;
+  border: none;
+  cursor: pointer;
+  background-color: #16130e;
+  border-radius: 50%;
+  width: 125px;
+  height: 120px;
+  box-shadow: inset 0px -2px 5px rgba(255, 255, 255, 0.05);
+}
+
+.calculator-buttons button:hover {
+  background-color: #8a8585;
+}
+.calculator-buttons button:active {
+  background-color: #5e5858;
+}
+.number.button {
+  color: #eaccaf;
+}
+.Add {
+  color: #eaccaf;
+}
+.operator.button {
+  color: #92aec6;
+}
+#function_action {
+  color: #92aec6;
+}
+#function_del_button {
+  color: #92aec6;
+}
+.function.button {
+  color: #d83c30;
+}
+#point_button {
+  color: #92aec6;
+}
+#result_button {
+  background-color: #456179;
+  color: white;
+}
+.calculator-display {
+  text-align: end;
+  margin-left: 20px;
+  font-size: 4.5rem;
+}
